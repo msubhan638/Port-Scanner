@@ -1,0 +1,6 @@
+Port 445 is OPEN
+Port 623 is OPEN
+Port 903 is OPEN
+Port 913 is OPEN
+Port 5040 is OPEN
+Port 7680 is OPEN
